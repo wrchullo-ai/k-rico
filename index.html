@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="K Rico - La mejor dulcería artesanal con los sabores más dulces y creativos.">
+    <meta name="keywords" content="dulces, caramelos, chocolate, trufas, postres, K Rico">
+    <title>K Rico - Dulcería Artesanal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .brand {
+            font-family: 'Fredoka+One', cursive;
+        }
+        .bg-candy-pink { background-color: #ff85a2; }
+        .text-candy-pink { color: #ff85a2; }
+        .bg-candy-blue { background-color: #a2d2ff; }
+        .bg-candy-yellow { background-color: #ffef96; }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #ff85a2 0%, #ffafbd 100%);
+        }
+    </style>
+</head>
+<body class="bg-pink-50 text-gray-800">
+
+    <!-- Navegación -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="brand text-3xl text-candy-pink tracking-wider">K RICO</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="#inicio" class="text-gray-600 hover:text-candy-pink px-3 py-2 font-semibold">Inicio</a>
+                        <a href="#productos" class="text-gray-600 hover:text-candy-pink px-3 py-2 font-semibold">Dulces</a>
+                        <a href="#nosotros" class="text-gray-600 hover:text-candy-pink px-3 py-2 font-semibold">Nosotros</a>
+                        <a href="#contacto" class="bg-candy-pink text-white px-5 py-2 rounded-full font-bold hover:bg-pink-600 transition">Contacto</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-candy-pink p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="gradient-bg text-white py-20 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl mb-6 drop-shadow-lg">¡La vida es más dulce con K Rico!</h1>
+            <p class="text-xl md:text-2xl mb-10 font-light italic">Descubre un universo de sabores, texturas y colores diseñados para endulzar tus mejores momentos.</p>
+            <a href="#productos" class="bg-white text-candy-pink px-8 py-4 rounded-full text-xl font-bold shadow-xl hover:bg-yellow-100 transition duration-300">Explorar catálogo</a>
+        </div>
+    </section>
+
+    <!-- Características -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            <div class="p-6">
+                <div class="bg-pink-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-candy-pink">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Hecho con Amor</h3>
+                <p class="text-gray-600">Cada dulce es seleccionado y preparado con el máximo cuidado artesanal.</p>
+            </div>
+            <div class="p-6">
+                <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-blue-500">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Envío Rápido</h3>
+                <p class="text-gray-600">Llevamos el dulzor hasta la puerta de tu casa en tiempo récord.</p>
+            </div>
+            <div class="p-6">
+                <div class="bg-yellow-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-yellow-600">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Calidad Premium</h3>
+                <p class="text-gray-600">Solo utilizamos ingredientes de primera para un sabor inolvidable.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos -->
+    <section id="productos" class="py-20 px-4 bg-pink-50">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-4xl text-candy-pink mb-4">Nuestros Favoritos</h2>
+            <p class="text-gray-600 mb-12 max-w-2xl mx-auto">Una selección de lo más pedido por nuestros dulceros expertos.</p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Producto 1 -->
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg border border-pink-100">
+                    <div class="h-64 bg-candy-yellow flex items-center justify-center relative">
+                        <span class="absolute top-4 right-4 bg-candy-pink text-white text-xs font-bold px-3 py-1 rounded-full">POPULAR</span>
+                        <div class="text-6xl">🍭</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Caramelos Arcoíris</h3>
+                        <p class="text-gray-600 mb-4">Explosión de sabores frutales en cada mordida. Un clásico que nunca falla.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-candy-pink">$4.50</span>
+                            <button class="bg-candy-blue text-white px-4 py-2 rounded-xl hover:bg-blue-500 transition">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg border border-pink-100">
+                    <div class="h-64 bg-pink-200 flex items-center justify-center">
+                        <div class="text-6xl">🍫</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Trufas de Chocolate</h3>
+                        <p class="text-gray-600 mb-4">Chocolate belga 70% cacao con un toque secreto de la casa.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-candy-pink">$12.00</span>
+                            <button class="bg-candy-blue text-white px-4 py-2 rounded-xl hover:bg-blue-500 transition">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card bg-white rounded-3xl overflow-hidden shadow-lg border border-pink-100">
+                    <div class="h-64 bg-blue-100 flex items-center justify-center">
+                        <div class="text-6xl">🍡</div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Nubes de Algodón</h3>
+                        <p class="text-gray-600 mb-4">Tan suaves y ligeras que sentirás que estás comiendo un pedacito de cielo.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-candy-pink">$6.75</span>
+                            <button class="bg-candy-blue text-white px-4 py-2 rounded-xl hover:bg-blue-500 transition">Añadir</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="py-20 px-4 bg-white">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h2 class="text-4xl text-candy-pink mb-6">Nuestra Dulce Historia</h2>
+                <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                    K Rico nació en una pequeña cocina con un gran sueño: crear momentos de felicidad a través del azúcar y la creatividad. Lo que empezó como un hobby familiar se convirtió en la dulcería favorita de la ciudad.
+                </p>
+                <p class="text-gray-700 text-lg mb-8 leading-relaxed">
+                    Creemos que cada celebración, por pequeña que sea, merece un detalle especial. Por eso, seguimos innovando con recetas tradicionales y toques modernos.
+                </p>
+                <div class="flex space-x-4">
+                    <div class="text-center">
+                        <span class="block text-3xl font-bold text-candy-pink">+10k</span>
+                        <span class="text-sm text-gray-500 uppercase">Clientes</span>
+                    </div>
+                    <div class="text-center">
+                        <span class="block text-3xl font-bold text-candy-pink">+50</span>
+                        <span class="text-sm text-gray-500 uppercase">Sabores</span>
+                    </div>
+                    <div class="text-center">
+                        <span class="block text-3xl font-bold text-candy-pink">5</span>
+                        <span class="text-sm text-gray-500 uppercase">Tiendas</span>
+                    </div>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 bg-candy-yellow rounded-3xl p-8 relative">
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1534432127763-782148903ef0?auto=format&fit=crop&q=80&w=800" alt="Tienda de dulces" class="w-full h-80 object-cover" onerror="this.src='https://via.placeholder.com/800x400?text=K+Rico+Shop'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-20 px-4 bg-candy-blue bg-opacity-20">
+        <div class="max-w-3xl mx-auto bg-white rounded-3xl shadow-2xl p-10">
+            <h2 class="text-4xl text-center text-candy-pink mb-8">¿Tienes un pedido especial?</h2>
+            <form class="space-y-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Nombre</label>
+                        <input type="text" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-candy-pink transition" placeholder="Tu nombre">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Correo</label>
+                        <input type="email" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-candy-pink transition" placeholder="hola@ejemplo.com">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold mb-2">Mensaje</label>
+                    <textarea class="w-full px-4 py-3 rounded-xl border border-gray-200 h-32 focus:outline-none focus:ring-2 focus:ring-candy-pink transition" placeholder="Cuéntanos qué necesitas..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-candy-pink text-white py-4 rounded-xl text-xl font-bold hover:bg-pink-600 transition shadow-lg">Enviar Mensaje Dulce</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <span class="brand text-3xl text-candy-pink block mb-4">K RICO</span>
+            <p class="text-gray-500 mb-8 max-w-sm mx-auto">Endulzando la vida, un caramelo a la vez.</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="#" class="text-gray-400 hover:text-candy-pink transition text-2xl">📸</a>
+                <a href="#" class="text-gray-400 hover:text-candy-pink transition text-2xl">🐦</a>
+                <a href="#" class="text-gray-400 hover:text-candy-pink transition text-2xl">📘</a>
+            </div>
+            <p class="text-xs text-gray-400">© 2024 K Rico Dulcería. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Funcionalidad básica para el menú móvil
+        const btn = document.getElementById('mobile-menu-button');
+        btn.addEventListener('click', () => {
+            const message = document.createElement('div');
+            message.className = 'fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-[100]';
+            message.innerHTML = `
+                <div class="bg-white p-8 rounded-3xl text-center max-w-xs mx-4">
+                    <h3 class="brand text-2xl text-candy-pink mb-4">Menú</h3>
+                    <nav class="flex flex-col space-y-4">
+                        <a href="#inicio" class="text-lg font-bold" onclick="this.parentElement.parentElement.parentElement.remove()">Inicio</a>
+                        <a href="#productos" class="text-lg font-bold" onclick="this.parentElement.parentElement.parentElement.remove()">Dulces</a>
+                        <a href="#nosotros" class="text-lg font-bold" onclick="this.parentElement.parentElement.parentElement.remove()">Nosotros</a>
+                        <a href="#contacto" class="text-lg font-bold" onclick="this.parentElement.parentElement.parentElement.remove()">Contacto</a>
+                    </nav>
+                    <button onclick="this.parentElement.parentElement.remove()" class="mt-8 text-gray-400 uppercase text-xs tracking-widest">Cerrar</button>
+                </div>
+            `;
+            document.body.appendChild(message);
+        });
+    </script>
+</body>
+</html>
